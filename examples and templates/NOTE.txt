@@ -1,1 +1,2 @@
-feel free to use these!! though uh. do note that to work with ttr they Will need some converting into jpg. and naming.
+feel free to use these!! please note however that the baked examples will need converting to jpg to work with ttr. 
+templates use the Clash UVs. ambulance chaser will require extra modifying to make sure it does not overlap with other cogs (darn you bake margins)
