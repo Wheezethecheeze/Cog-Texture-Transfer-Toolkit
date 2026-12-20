@@ -6,9 +6,11 @@ these blender files are here to help content pack creators both with porting cog
 
 
 
-requires Blender 4.5.4 LTS or higher, photo editing software (ex. photoshop, gimp, krita) for manual editing (seams, stitching palettized cog textures together, flunky glasses for now because when i tried to transfer using blender it just crashed it. owie.), and basic content pack creation knowledge.
+requires Blender 4.5.4 LTS or higher, photo editing software (ex. photoshop, gimp, krita) for manual editing (seams, stitching palettized cog textures together, flunky glasses due to them being a separate blend file), and basic content pack creation knowledge.
 
 
 
 check out the user manual pdf to get started! 
 
+
+i plan on updating this relatively soon if i can figure out a few things,, 
